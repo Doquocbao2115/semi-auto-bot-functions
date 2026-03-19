@@ -1,0 +1,8 @@
+start chrome --profile-directory="Profile 3" "z"
+start chrome --profile-directory="Profile 4" "z"
+start chrome --profile-directory="Profile 5" "z"
+start chrome --profile-directory="Profile 6" "z"
+start chrome --profile-directory="Profile 9" "z"
+start chrome --profile-directory="Profile 10" "z"
+start chrome --profile-directory="Profile 12" "z"
+start chrome --profile-directory="Profile 18" "z"
